@@ -1,0 +1,12 @@
+[package]
+name = "zahlentippen"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+egui = "0.29"
+rand = "0.8"
+
+[profile.release]
+lto = true
